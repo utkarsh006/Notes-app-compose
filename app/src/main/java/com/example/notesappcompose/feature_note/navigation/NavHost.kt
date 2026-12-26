@@ -26,7 +26,7 @@ fun AppNavHost() {
             }
 
             composable(
-                route = NavScreen.AddEditNoteScreen.route,
+                route = NavScreen.AddEditNoteScreen.route + "?noteId={noteId}&noteColor={noteColor}",
                 arguments = listOf(
                     navArgument(name = "noteId") {
                         type = NavType.IntType
