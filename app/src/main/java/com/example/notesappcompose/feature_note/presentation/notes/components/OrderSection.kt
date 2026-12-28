@@ -50,9 +50,9 @@ fun OrderSection(
         Row(modifier = Modifier.fillMaxWidth()) {
             DefaultRadioButton(
                 text = "Ascending",
-                selected = noteOrder.orderType is OrderType.Descending,
+                selected = noteOrder.orderType is OrderType.Ascending,
                 onSelected = {
-                    onOrderChange(noteOrder.copyNoteHelper(OrderType.Descending))
+                    onOrderChange(noteOrder.copyNoteHelper(OrderType.Ascending))
                 }
             )
 
@@ -60,9 +60,9 @@ fun OrderSection(
 
             DefaultRadioButton(
                 text = "Descending",
-                selected = noteOrder.orderType is OrderType.Ascending,
+                selected = noteOrder.orderType is OrderType.Descending,
                 onSelected = {
-                    onOrderChange(noteOrder.copyNoteHelper(OrderType.Ascending))
+                    onOrderChange(noteOrder.copyNoteHelper(OrderType.Descending))
                 }
             )
         }
